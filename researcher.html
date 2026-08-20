@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Researcher — Sivakami Ma'am</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    min-height: 100vh;
+    background: #f7f3ea;
+    color: #26352f;
+    font-family: 'Inter', sans-serif;
+    padding: 60px 30px;
+}
+.wrap { max-width: 900px; margin: 0 auto; text-align: center; }
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 600;
+    margin-bottom: 50px;
+    opacity: 0;
+    animation: fadeIn 1.2s ease forwards;
+}
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 40px;
+}
+.card {
+    background: #fffdf9;
+    border: 1px solid #e3d9c6;
+    border-radius: 16px;
+    padding: 30px 24px;
+    text-align: left;
+    cursor: default;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 1s ease forwards;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(38,53,47,0.08);
+}
+.card .icon { font-size: 26px; margin-bottom: 12px; display: block; }
+.card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #26352f;
+}
+.card p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #5a6b62;
+}
+.card.gender {
+    grid-column: span 2;
+    background: #f4ece5;
+    border-color: #d8b8a3;
+    cursor: pointer;
+}
+.card.gender h3 { color: #8a4f38; }
+.reveal {
+    margin-top: 14px;
+    font-style: italic;
+    font-size: 15px;
+    color: #8a4f38;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease, margin-top 0.5s ease;
+}
+.card.gender.open .reveal {
+    max-height: 100px;
+    margin-top: 14px;
+}
+.hint {
+    font-size: 12px;
+    color: #a68a75;
+    margin-top: 8px;
+    letter-spacing: 0.5px;
+}
+.next-btn {
+    margin-top: 20px;
+    padding: 14px 34px;
+    background: #4a5d54;
+    color: #f7f3ea;
+    border: none;
+    border-radius: 30px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    opacity: 0;
+    animation: fadeIn 1s ease forwards;
+    animation-delay: 1.8s;
+}
+.next-btn:hover { background: #35443c; }
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+    <h1>What you've taught us</h1>
+
+    <div class="cards">
+        <div class="card" style="animation-delay: 0.3s;">
+            <span class="icon">📊</span>
+            <h3>Quantitative Research</h3>
+            <p>How to make sense of data.</p>
+        </div>
+
+     <div class="card" style="animation-delay: 0.6s;">
+    <svg width="44" height="30" viewBox="0 0 44 30" style="margin-bottom: 12px;">
+        <circle cx="10" cy="9" r="6" fill="#c98a6b"/>
+        <path d="M2 28c0-6 4-11 8-11s8 5 8 11" fill="#c98a6b" opacity="0.85"/>
+        <circle cx="24" cy="7" r="7" fill="#8a4f38"/>
+        <path d="M14 28c0-7.5 4.5-13 10-13s10 5.5 10 13" fill="#8a4f38" opacity="0.9"/>
+        <circle cx="37" cy="10" r="5" fill="#d8b8a3"/>
+        <path d="M30 28c0-5 3-9 7-9s7 4 7 9" fill="#d8b8a3" opacity="0.85"/>
+    </svg>
+    <h3>Population & Health</h3>
+    <p>Health, poverty, and policy — seen not just as data points, but as the lives of real communities, especially the ones most often left out of the count.</p>
+</div>
+
+        <div class="card" style="animation-delay: 0.9s;">
+            <span class="icon">🧠</span>
+            <h3>Critical Thinking</h3>
+       
+        </div>
+
+        <div class="card gender" style="animation-delay: 1.2s;" onclick="this.classList.toggle('open')">
+            <span class="icon">⚖️</span>
+            <h3>Gender Analysis</h3>
+            <p>How to ask who is being counted, who is missing, and why.</p>
+            <div class="reveal">
+                "Perhaps the most important lesson: never look at a number without asking whose story is behind it."
+            </div>
+            <div class="hint">Tap to reveal</div>
+        </div>
+    </div>
+
+    <button class="next-btn" onclick="window.location.href='runner.html'">
+        CONTINUE →
+    </button>
+</div>
+</body>
+</html>

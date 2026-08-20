@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Other Dataset — Sivakami Ma'am</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    min-height: 100vh;
+    background: #f7f3ea;
+    color: #26352f;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 30px;
+    position: relative;
+    overflow: hidden;
+}
+.runner-bg {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    height: 90%;
+    max-width: 45%;
+    object-fit: contain;
+    opacity: 0.35;
+    pointer-events: none;
+    z-index: 0;
+}
+.wrap { position: relative; z-index: 1; }
+.wrap { max-width: 750px; text-align: center; }
+.tag {
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #a68a75;
+    text-transform: uppercase;
+    opacity: 0;
+    animation: fadeIn 1s ease forwards;
+}
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-weight: 600;
+    margin: 14px 0 50px;
+    opacity: 0;
+    animation: fadeIn 1s ease forwards;
+    animation-delay: 0.3s;
+}
+.track {
+    position: relative;
+    width: 100%;
+    height: 6px;
+    background: #e3d9c6;
+    border-radius: 10px;
+    margin: 60px 0 20px;
+}
+.track-fill {
+    position: absolute;
+    top: 0; left: 0;
+    height: 100%;
+    width: 0%;
+    background: #8a4f38;
+    border-radius: 10px;
+    animation: fill 3.5s ease forwards;
+    animation-delay: 0.8s;
+}
+.dot {
+    position: absolute;
+    top: 50%;
+    left: 0%;
+    width: 16px;
+    height: 16px;
+    background: #4a5d54;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 0 6px rgba(74,93,84,0.15);
+    animation: move 3.5s ease forwards;
+    animation-delay: 0.8s;
+}
+.milestones {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #5a6b62;
+    margin-bottom: 50px;
+}
+.milestones span {
+    opacity: 0;
+    animation: fadeIn 0.8s ease forwards;
+}
+.milestones span:nth-child(1) { animation-delay: 1s; }
+.milestones span:nth-child(2) { animation-delay: 1.7s; }
+.milestones span:nth-child(3) { animation-delay: 2.4s; }
+.milestones span:nth-child(4) { animation-delay: 3.1s; }
+.milestones span:nth-child(5) { animation-delay: 3.8s; font-weight: 600; color: #8a4f38; }
+.line {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #4a5d54;
+    opacity: 0;
+    animation: fadeIn 1s ease forwards;
+    animation-delay: 4.4s;
+    margin-bottom: 10px;
+}
+.line.funny {
+    font-style: italic;
+    animation-delay: 5s;
+    margin-bottom: 40px;
+}
+.hypothesis {
+    background: #fffdf9;
+    border: 1px solid #e3d9c6;
+    border-radius: 16px;
+    padding: 26px;
+    font-size: 17px;
+    opacity: 0;
+    animation: fadeIn 1s ease forwards;
+    animation-delay: 5.6s;
+}
+.hypothesis .result {
+    margin-top: 10px;
+    color: #4a5d54;
+    font-weight: 600;
+}
+.next-btn {
+    margin-top: 40px;
+    padding: 14px 34px;
+    background: #4a5d54;
+    color: #f7f3ea;
+    border: none;
+    border-radius: 30px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    opacity: 0;
+    animation: fadeIn 1s ease forwards;
+    animation-delay: 6.2s;
+}
+.next-btn:hover { background: #35443c; }
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fill {
+    from { width: 0%; }
+    to { width: 100%; }
+}
+@keyframes move {
+    from { left: 0%; }
+    to { left: 100%; }
+}
+</style>
+</head>
+<body>
+<img class="runner-bg" src="sivakami_runner_sketch.png" alt="">
+<div class="wrap">
+
+    <div class="tag">There is another dataset we discovered...</div>
+    <h1>Sivakami Ma'am: The Runner</h1>
+
+    <div class="track">
+        <div class="track-fill"></div>
+        <div class="dot"></div>
+    </div>
+    <div class="milestones">
+        <span>Discipline</span>
+        <span>Persistence</span>
+        <span>Strength</span>
+        <span>Consistency</span>
+        <span>Finish Line</span>
+    </div>
+
+<p class="line">Turns out, discipline doesn't stay in the classroom.</p>
+<p class="line funny">She takes it to the finish line too. ❤️</p>
+
+    <div class="hypothesis">
+        Our hypothesis: if Sivakami Ma'am sets a goal...<br>
+        she probably finishes it.
+        <div class="result">Hypothesis supported. ✓</div>
+    </div>
+
+    <button class="next-btn" onclick="window.location.href='beyond.html'">
+        CONTINUE →
+    </button>
+</div>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Statistically Speaking — Sivakami Ma'am</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    min-height: 100vh;
+    background: #f7f3ea;
+    color: #26352f;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px;
+}
+.wrap { max-width: 700px; }
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 40px;
+    opacity: 0;
+    animation: fadeIn 1.5s ease forwards;
+}
+.stat {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1px solid #d8cfc0;
+    padding: 14px 0;
+    opacity: 0;
+    animation: fadeIn 1s ease forwards;
+}
+.stat .num {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: #8a6f5c;
+    min-width: 90px;
+    text-align: left;
+}
+.stat .label {
+    font-size: 17px;
+    color: #4a5d54;
+    text-align: right;
+}
+.line {
+    margin-top: 50px;
+    font-size: 19px;
+    font-style: italic;
+    color: #4a5d54;
+    opacity: 0;
+    animation: fadeIn 1.5s ease forwards;
+}
+.next-btn {
+    margin-top: 40px;
+    padding: 14px 34px;
+    background: #4a5d54;
+    color: #f7f3ea;
+    border: none;
+    border-radius: 30px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    opacity: 0;
+    animation: fadeIn 1.5s ease forwards;
+}
+.next-btn:hover { background: #35443c; }
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+    <h1>Sivakami Ma'am, statistically speaking...</h1>
+
+    <div class="stat" style="animation-delay: 0.3s;">
+        <span class="num">100%</span>
+        <span class="label">Discipline</span>
+    </div>
+    <div class="stat" style="animation-delay: 0.6s;">
+        <span class="num">100%</span>
+        <span class="label">Straightforwardness</span>
+    </div>
+    <div class="stat" style="animation-delay: 0.9s;">
+        <span class="num">∞</span>
+        <span class="label">Questions asked in class</span>
+    </div>
+    <div class="stat" style="animation-delay: 1.2s;">
+        <span class="num">∞</span>
+        <span class="label">Research concepts that made us rethink</span>
+    </div>
+    <div class="stat" style="animation-delay: 1.5s;">
+        <span class="num">???</span>
+        <span class="label">Number of times we checked our analysis again 😂</span>
+    </div>
+
+    <p class="line" style="animation-delay: 2s;">
+        But quantitative research has one problem...<br>
+        Numbers don't tell the whole story.
+    </p>
+
+    <button class="next-btn" style="animation-delay: 2.5s;" onclick="window.location.href='researcher.html'">
+        SO WE LOOKED BEYOND THE NUMBERS →
+    </button>
+</div>
+</body>
+</html>

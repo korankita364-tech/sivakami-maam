@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beyond the Numbers — Sivakami Ma'am</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #f7f3ea;
+            color: #26352f;
+            font-family: Georgia, "Times New Roman", serif;
+            overflow: hidden;
+        }
+
+        .page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            padding: 30px;
+        }
+
+        .content {
+            max-width: 800px;
+            animation: fadeUp 2s ease;
+            position: relative;
+            z-index: 2;
+        }
+
+        .small-text {
+            font-family: Arial, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            font-size: 13px;
+            color: #718277;
+            margin-bottom: 28px;
+        }
+
+        h1 {
+            font-size: clamp(55px, 9vw, 105px);
+            font-weight: normal;
+            letter-spacing: -3px;
+            line-height: 0.95;
+            margin-bottom: 25px;
+        }
+
+        .subtitle {
+            font-size: 25px;
+            font-style: italic;
+            color: #68756f;
+            margin-bottom: 18px;
+        }
+
+        .name {
+            font-family: Arial, sans-serif;
+            font-size: 17px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 55px;
+        }
+
+        .quote {
+            font-size: 19px;
+            line-height: 1.8;
+            color: #53635b;
+            max-width: 570px;
+            margin: auto;
+        }
+
+        .line {
+            width: 70px;
+            height: 1px;
+            background: #87978d;
+            margin: 30px auto;
+        }
+
+        .leaf {
+            position: absolute;
+            font-size: 45px;
+            opacity: 0.18;
+            animation: float 5s ease-in-out infinite;
+        }
+
+        .leaf1 {
+            top: 12%;
+            left: 10%;
+        }
+
+        .leaf2 {
+            bottom: 13%;
+            right: 11%;
+            animation-delay: 1s;
+        }
+
+        .leaf3 {
+            top: 18%;
+            right: 16%;
+            font-size: 30px;
+            animation-delay: 2s;
+        }
+
+        .leaf4 {
+            bottom: 18%;
+            left: 15%;
+            font-size: 32px;
+            animation-delay: 3s;
+        }
+
+        .button {
+            margin-top: 45px;
+            padding: 15px 35px;
+            border: 1px solid #718277;
+            background: transparent;
+            color: #35463e;
+            font-family: Arial, sans-serif;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 12px;
+            cursor: pointer;
+            transition: all 0.4s ease;
+        }
+
+        .button:hover {
+            background: #35463e;
+            color: #f7f3ea;
+            transform: translateY(-3px);
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-15px) rotate(5deg);
+            }
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 55px;
+            }
+
+            .subtitle {
+                font-size: 19px;
+            }
+
+            .quote {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="page">
+
+        <div class="leaf leaf1">🌿</div>
+        <div class="leaf leaf2">🍃</div>
+        <div class="leaf leaf3">✦</div>
+        <div class="leaf leaf4">🌱</div>
+
+        <div class="content">
+
+            <div class="small-text">A little something for</div>
+           <div class="name">
+                Sivakami Ma'am
+            </div>
+
+            <h1>Beyond<br>the Numbers</h1>
+
+            <div class="subtitle">
+                Because some people can't be measured in numbers.
+            </div>
+
+            <div class="line"></div>
+
+ 
+
+            <div class="quote">
+                A small digital tribute from a few students,
+                made with memories, gratitude, and a little bit of research.
+            </div>
+
+            <button class="button" onclick="window.location.href='story.html'">
+                Begin the story
+            </button>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

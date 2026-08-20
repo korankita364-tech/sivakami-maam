@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Beyond the Numbers</title>
+    <style>
+.intro-line {
+    font-size: 22px;
+    font-style: italic;
+    color: #4a5d54;
+    opacity: 0;
+    animation: fadeIn 2s ease forwards;
+    margin-bottom: 30px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+        body {
+            margin: 0;
+            background: #f7f3ea;
+            color: #263b36;
+            font-family: Georgia, serif;
+            text-align: center;
+        }
+
+        .page {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            font-size: 55px;
+            font-weight: normal;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 21px;
+            line-height: 1.8;
+            max-width: 700px;
+        }
+
+        .small {
+            font-family: Arial, sans-serif;
+            letter-spacing: 4px;
+            font-size: 13px;
+            color: #71817a;
+        }
+
+        .button {
+            margin-top: 35px;
+            padding: 14px 30px;
+            border: 1px solid #71817a;
+            text-decoration: none;
+            color: #263b36;
+            font-family: Arial, sans-serif;
+            letter-spacing: 2px;
+            font-size: 13px;
+        }
+
+        .button:hover {
+            background: #263b36;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="page">  <p class="intro-line">The story begins here... 🌿 </p>
+
+    <div class="small">A FEW WORDS OF GRATITUDE</div>
+
+    <h1>More Than<br>What We Measure</h1>
+
+    <p>
+        In research, we learn to look at numbers, patterns,
+        variables and significance.
+    </p>
+
+    <p>
+        But sometimes, the most meaningful things are the ones
+        that cannot be captured in a dataset.
+    </p>
+
+    <p>
+        The lessons, questions, encouragement and perspectives
+        that stay with us long after the class is over.
+    </p>
+
+    
+<button class="button" onclick="window.location.href='numbers.html'">
+    Click to begin →
+</button>
+
+</div>
+
+</body>
+</html>

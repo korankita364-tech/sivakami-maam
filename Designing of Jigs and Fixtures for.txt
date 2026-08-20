@@ -1,0 +1,5 @@
+Designing of Jigs and Fixtures for machining of Gear box components using Siemens NX software.
+Designed mandrels and gauges for precision components to meet tolerance and quality specifications. 
+Prepared stage drawings for production of components using AutoCad.
+Reverse engineering of worn out and damaged components and created 3D models for in-house manufacturing.
+Drafted technical specifications for the parts to be procured from external vendors.
